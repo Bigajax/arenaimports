@@ -1,0 +1,18 @@
+/* A LOGO DA ARENA NO MENU DO PAINEL (30/11/2026, achado conferindo a Outlet Brasil).
+   A logo dela é BRANCA (o "ARENA" e o "A" do símbolo; só o arco e o IMPORTS são verdes),
+   feita para o preto do site; o painel põe a logo da loja num quadrado branco
+   (moldura.css do pacote) e o "ARENA" sumia. Aqui, onde a imagem for a logo do
+   loja.config, o fundo é o preto da marca (o --ar-tinta da entrada). A entrada já é
+   escura (login/entrada.css) e não muda. Se a dona trocar a logo pelo perfil, isto sai. */
+.pn :has(> img[src*="/marca/logo.png"]) {
+  background: #0b0b0b !important;
+}
+.pn .pn-lateral__inicial:has(> img[src*="/marca/logo.png"]) {
+  padding: 0.3rem !important;
+}
+.pn .pn-lateral__inicial:has(> img[src*="/marca/logo.png"]) > img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+  object-position: center !important;
+}
